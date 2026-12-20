@@ -6,6 +6,22 @@ This folder contains the complete assignment lifecycle: six deliverables plus th
 
 ---
 
+## Screenshots
+
+Screenshots are stored in the repository's top-level `screenshots/` folder.
+
+| Storefront | Approaching budget (₹800 of ₹1,000 = 80%) |
+| --- | --- |
+| ![Aangan storefront with hero and budget card](../screenshots/shop.png) | ![Cart showing approaching budget at 80%](../screenshots/cart-approaching.png) |
+
+| Exceeded budget (₹1,240, over by ₹240) | Checkout stays open over budget |
+| --- | --- |
+| ![Cart showing budget exceeded by ₹240](../screenshots/cart-exceeded.png) | ![Checkout preview dialog with over-budget notice](../screenshots/checkout-over-budget.png) |
+
+<p><img src="../screenshots/mobile-cart.png" width="300" alt="Cart at 390 px mobile viewport showing budget exceeded" /><br /><em>Mobile, 390 px: the same budget card and exceeded state in a single column.</em></p>
+
+---
+
 ## Folder contents
 
 ```

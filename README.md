@@ -4,6 +4,18 @@ An optional spending-awareness feature inside a small React storefront (**Aangan
 
 This repository contains both the runnable application and the six assignment deliverables.
 
+## Screenshots
+
+| Storefront | Approaching budget (₹800 of ₹1,000 = 80%) |
+| --- | --- |
+| ![Aangan storefront with hero and budget card](screenshots/shop.png) | ![Cart showing approaching budget at 80%](screenshots/cart-approaching.png) |
+
+| Exceeded budget (₹1,240, over by ₹240) | Checkout stays open over budget |
+| --- | --- |
+| ![Cart showing budget exceeded by ₹240](screenshots/cart-exceeded.png) | ![Checkout preview dialog with over-budget notice](screenshots/checkout-over-budget.png) |
+
+<p><img src="screenshots/mobile-cart.png" width="300" alt="Cart at 390 px mobile viewport showing budget exceeded" /><br /><em>Mobile, 390 px: the same budget card and exceeded state in a single column.</em></p>
+
 ## Run the app
 
 Requires Node.js (verified on Node 24.22.1).
@@ -32,6 +44,7 @@ Pricing: GST-inclusive prices (18% disclosed only); `KORA10` = 10% off items cap
 ```
 ├── src/                  Application source (14 components, hooks, reducer, pure pricing module, tests)
 ├── public/               Local WebP imagery and favicon
+├── screenshots/          App screenshots used in this README
 ├── index.html            Vite entry HTML
 ├── package.json          Scripts and dependencies
 ├── vite.config.js
