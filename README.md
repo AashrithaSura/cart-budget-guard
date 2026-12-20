@@ -1,0 +1,62 @@
+# Cart Budget Guard
+
+An optional spending-awareness feature inside a small React storefront (**Aangan**). A shopper sets a rupee budget, and the cart shows live totals with one of four calm states — Normal, Approaching, Reached, Exceeded — plus helpful actions. Checkout is never blocked, the budget never changes on its own, and copy never pressures.
+
+This repository contains both the runnable application and the six assignment deliverables.
+
+## Run the app
+
+Requires Node.js (verified on Node 24.22.1).
+
+```bash
+npm install
+npm run dev     # open the printed URL (default http://localhost:5173)
+npm test        # 3 files, 82/82 tests
+npm run build   # production bundle into dist/
+```
+
+Routes: `#/shop` and `#/cart`. Set a budget of **₹1,000** on the cart page to try the states:
+
+| State | Cart | Total | % used |
+| --- | --- | --- | --- |
+| Normal | 2 × Terra Insulated Bottle (₹399) | ₹798 | 79.8% |
+| Approaching | 1 × Brew Pour-Over Set (₹800) | ₹800 | 80.0% |
+| Reached | 1 × Halo Desk Lamp (₹1,000) | ₹1,000 | 100% |
+| Exceeded | Brew Pour-Over + Botanica Hand Cream Trio (₹440) | ₹1,240 | 124% |
+| Coupon crosses state | Terra Bottle + Botanica Trio (₹839), apply `KORA10` | ₹755 | 75.5% |
+
+Pricing: GST-inclusive prices (18% disclosed only); `KORA10` = 10% off items capped at ₹150, applied before the ₹499 free-delivery test, otherwise ₹49 delivery. Budget is optional, whole rupees ₹100–₹10,00,000, stored in LocalStorage under `aangan-budget-guard-v1` with validation and safe fallback.
+
+## Repository layout
+
+```
+├── src/                  Application source (14 components, hooks, reducer, pure pricing module, tests)
+├── public/               Local WebP imagery and favicon
+├── index.html            Vite entry HTML
+├── package.json          Scripts and dependencies
+├── vite.config.js
+└── Cart-Budget-Guard/    Assignment submission bundle
+    ├── 01_PR_FAQ.pdf
+    ├── 02_Mob_Elaboration_with_AI.pdf
+    ├── 03_Design_Document.pdf
+    ├── 04_One_Bolt/
+    │   ├── Bolt_Log.pdf
+    │   └── Source_Code/  Clean snapshot of the app source (no node_modules, no dist)
+    ├── 05_Mock_COE.pdf
+    ├── 06_Reflection.pdf
+    └── README.md         Submission overview, demo table, honesty notes
+```
+
+## Verification (final run)
+
+- **Tests:** 82/82 passed — 56 logic (`src/lib/budget.test.js`), 10 state (`src/state/shopReducer.test.js`), 16 UI (`src/App.test.jsx`), 10.47 s.
+- **Build:** 2.09 s — JS 269.23 kB (gzip 83.10 kB), CSS 52.88 kB (gzip 10.23 kB).
+- **Browser checks:** Playwright + Chromium at 1440×900, 1920×1080, 390×844 and 360×780 — states, exact copy, persistence, focus trap/Escape/restore, exceeded checkout, no horizontal overflow, zero console errors or warnings.
+
+## Notes
+
+- **AI assistance:** application and test code was written by AI under review; the brief, review decisions and validation were human. Details are recorded in the Mob Elaboration, Bolt Log and Reflection.
+- **Hypothetical content:** the customer quote in the PR/FAQ and the incident in the Mock COE are illustrative/simulated and labelled as such.
+- No accounts, backend, network requests, secrets or personal data are involved.
+
+Full submission details are in [Cart-Budget-Guard/README.md](Cart-Budget-Guard/README.md).
