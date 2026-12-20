@@ -48,17 +48,29 @@ Pricing: GST-inclusive prices (18% disclosed only); `KORA10` = 10% off items cap
 ├── index.html            Vite entry HTML
 ├── package.json          Scripts and dependencies
 ├── vite.config.js
-└── Cart-Budget-Guard/    Assignment submission bundle
-    ├── 01_PR_FAQ.pdf
-    ├── 02_Mob_Elaboration_with_AI.pdf
-    ├── 03_Design_Document.pdf
-    ├── 04_One_Bolt/
-    │   ├── Bolt_Log.pdf
-    │   └── Source_Code/  Clean snapshot of the app source (no node_modules, no dist)
-    ├── 05_Mock_COE.pdf
-    ├── 06_Reflection.pdf
-    └── README.md         Submission overview, demo table, honesty notes
+├── 01_PR_FAQ.pdf         Deliverable 01 — launch PR/FAQ (1 page)
+├── 02_Mob_Elaboration_with_AI.pdf  Deliverable 02 — brief, AI draft, review edits (2 pages)
+├── 03_Design_Document.pdf          Deliverable 03 — options, architecture, risks (3 pages)
+├── 04_One_Bolt/
+│   ├── Bolt_Log.pdf      Deliverable 04 — Plan–Execute log (4 pages)
+│   └── Source_Code/      Clean snapshot of the app source (no node_modules, no dist)
+├── 05_Mock_COE.pdf       Deliverable 05 — hypothetical incident review (1 page)
+└── 06_Reflection.pdf     Deliverable 06 — reflection (1 page)
 ```
+
+## Deliverables
+
+| # | File | What it covers |
+| --- | --- | --- |
+| 01 | [01_PR_FAQ.pdf](01_PR_FAQ.pdf) | Why a shopper needs the feature, launch press release, customer and internal FAQs |
+| 02 | [02_Mob_Elaboration_with_AI.pdf](02_Mob_Elaboration_with_AI.pdf) | Original brief, AI's first proposal, seven review edits with reasons, stories, acceptance criteria, NFRs, risks, units |
+| 03 | [03_Design_Document.pdf](03_Design_Document.pdf) | LocalStorage vs backend trade-offs, chosen architecture, diagram, failure handling, open questions |
+| 04 | [04_One_Bolt/Bolt_Log.pdf](04_One_Bolt/Bolt_Log.pdf) | U1–U8: AI plan → my review → AI execute → my validation, with real evidence |
+| 04 | [04_One_Bolt/Source_Code/](04_One_Bolt/Source_Code) | Clean source snapshot of the app (source, public assets, config) |
+| 05 | [05_Mock_COE.pdf](05_Mock_COE.pdf) | Hypothetical stale-warning incident: impact, timeline, 5 Whys, owner-dated actions, blameless review |
+| 06 | [06_Reflection.pdf](06_Reflection.pdf) | Where AI helped or erred, rejected suggestions, own decisions, lessons |
+
+The customer quote in the PR/FAQ and the incident in the Mock COE are labelled illustrative/hypothetical. Application and test code was written by AI under human review; the Bolt Log records which fixes changed product code versus a test fixture or verification script.
 
 ## Verification (final run)
 
@@ -71,5 +83,3 @@ Pricing: GST-inclusive prices (18% disclosed only); `KORA10` = 10% off items cap
 - **AI assistance:** application and test code was written by AI under review; the brief, review decisions and validation were human. Details are recorded in the Mob Elaboration, Bolt Log and Reflection.
 - **Hypothetical content:** the customer quote in the PR/FAQ and the incident in the Mock COE are illustrative/simulated and labelled as such.
 - No accounts, backend, network requests, secrets or personal data are involved.
-
-Full submission details are in [Cart-Budget-Guard/README.md](Cart-Budget-Guard/README.md).
